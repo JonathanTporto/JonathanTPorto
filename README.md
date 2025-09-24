@@ -21,9 +21,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jonporto41/jonporto41/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
+
 
 ---
 
